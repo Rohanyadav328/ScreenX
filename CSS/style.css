@@ -266,7 +266,7 @@ header {
 
 /* HIDE SCROLLBAR  */
 .card-slider::-webkit-scrollbar {
-     display: none;
+     display: block;
 }
 
 .card-slider::-webkit-scrollbar-track {
@@ -640,7 +640,7 @@ header {
         width: 170px;
         min-width: 170px;
         
-        height: auto;
+        height: 300px;
         border-radius: 15px;
         
         scroll-snap-align: start;
@@ -674,6 +674,10 @@ header {
     .movie-info span{
         font-size: 12px;
     }
+
+    .card-slider::-webkit-scrollbar {
+     display: none;
+}
 }
 
 @media(max-width:425px) {
