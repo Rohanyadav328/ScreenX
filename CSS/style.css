@@ -24,7 +24,7 @@ body {
     --accent-hover: #3b75ec;
 
     --transition: 0.3s ease;
-    --radius: 15px;
+    --radius: 10px;
 
 }
 
@@ -183,6 +183,9 @@ header {
 
     border-radius: var(--radius);
     overflow: hidden;
+
+    position: relative;
+    z-index: 10;
 }
 
 .search-box input {
